@@ -27,4 +27,4 @@
     "No process-access, memory, network or kernel telemetry is analyzed.",
     "Synthetic input must never be represented as real endpoint evidence."
   ]
-}\n
+}

@@ -68,10 +68,14 @@ Before submission, include only redacted evidence. Do not upload computer names,
 
 ## Submission checklist
 
-- [ ] Review `docs/research-report.md` and confirm candidate details.
-- [ ] Run the inventory script and redact sensitive identifiers before submission.
-- [ ] Check Sysmon availability; export only if already configured.
-- [ ] Run the unit tests and retain the actual output.
-- [ ] Verify current Chrome and Windows patch status against vendor advisories.
-- [ ] Export the report as PDF if the assignment requires PDF.
-- [ ] Submit the repository ZIP and report in the format requested by Web3Task.
+- [x] Research report and evidence register included.
+- [x] Candidate-provided Windows inventory details documented in the report; raw inventory is intentionally not bundled because it can contain device identifiers.
+- [x] Offline unit tests executed during package validation on 4 December 2026: 5 passed.
+- [x] Synthetic detector executed during package validation: 2 findings from synthetic input.
+- [ ] Candidate: rerun the inventory script if a fresh snapshot is required, then review/redact the JSON before adding it.
+- [ ] Candidate: check whether Sysmon is already installed/configured; export only if it is. Otherwise leave OBS-02 pending.
+- [ ] Candidate: verify current Chrome and Windows patch status against vendor advisories and record the verification date.
+- [ ] Candidate: export the report as PDF if the assignment requires PDF.
+- [ ] Candidate: submit the repository and report in the format requested by Web3Task.
+
+The checked test items above refer to validation performed while preparing this package, not to exploit reproduction or validation on the candidate's Windows device. The remaining candidate actions are intentionally left unchecked.
