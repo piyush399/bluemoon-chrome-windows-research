@@ -103,6 +103,27 @@ Public reporting references selected older Windows builds, including Windows 11 
 
 **Important:** A Windows build number alone does not prove whether a particular system is vulnerable. Exact vendor advisories and installed security updates must be checked.
 
+### 3.4 Exploit Prerequisites and Required Conditions
+
+The following prerequisites describe the high-level conditions associated with the publicly reported chain. Exact exploit requirements and implementation details are not fully available in public sources.
+
+| Stage | High-level prerequisite | Confidence |
+|---|---|---|
+| CVE-2026-85046 | A browser processes attacker-controlled web content while running an affected V8 version. | Medium – exact trigger details are not fully public |
+| CVE-2026-87491 | The attacker has an initial browser/V8 foothold and the relevant V8 sandbox boundary is present and affected. | Medium – based on the reported chain |
+| CVE-2026-85880 | Code execution has reached a local user-mode context, and the Windows system is within the affected and unpatched scope. | High – local privilege escalation is the reported role; exact build applicability requires vendor verification |
+
+**Important conditions and limitations:**
+
+- The browser must process the relevant malicious or specially crafted content for the browser-side stages to become relevant.
+- The sandbox-escape stage depends on the browser-side compromise and the applicable V8 security boundary.
+- The Windows privilege-escalation stage requires a local execution context; it is not simply a remote attack against every Windows device.
+- The exact vulnerable and fixed version ranges must be verified using the relevant vendor advisories.
+- Public reporting does not establish that every Windows 11 build is affected.
+- These are high-level prerequisites, not a reproduction procedure. No exploit was executed during this research.
+
+**Evidence classification:** Publicly reported chain roles are treated as documented findings. Specific trigger conditions not confirmed by vendor or original threat-research sources are labelled as medium-confidence or unverified.
+
 ## 4. Exploit-Chain Overview
 
 The following is a conceptual representation of the publicly reported chain, not a reproduced exploit.
