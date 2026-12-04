@@ -1,0 +1,30 @@
+{
+  "input_file": "synthetic-sysmon-events.json",
+  "finding_count": 2,
+  "findings": [
+    {
+      "severity": "medium",
+      "rule": "BROWSER_SPAWNS_SCRIPT_OR_LOLBIN",
+      "reason": "A browser process is the parent of a scripting or dual-use Windows utility.",
+      "image": "C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe",
+      "parent_image": "C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe",
+      "time_created": "2026-12-03T10:01:00.000Z",
+      "analyst_action": "Validate the user action, command line, signer, file path and surrounding endpoint telemetry."
+    },
+    {
+      "severity": "medium",
+      "rule": "BROWSER_SPAWNS_SCRIPT_OR_LOLBIN",
+      "reason": "A browser process is the parent of a scripting or dual-use Windows utility.",
+      "image": "C:\\\\Windows\\\\System32\\\\cmd.exe",
+      "parent_image": "C:\\\\Program Files (x86)\\\\Microsoft\\\\Edge\\\\Application\\\\msedge.exe",
+      "time_created": "2026-12-03T10:02:00.000Z",
+      "analyst_action": "Validate the user action, command line, signer, file path and surrounding endpoint telemetry."
+    }
+  ],
+  "limitations": [
+    "Heuristic only; not a CVE-specific signature.",
+    "A browser spawning a utility can be legitimate and requires investigation.",
+    "No process-access, memory, network or kernel telemetry is analyzed.",
+    "Synthetic input must never be represented as real endpoint evidence."
+  ]
+}\n

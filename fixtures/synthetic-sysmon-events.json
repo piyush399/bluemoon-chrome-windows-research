@@ -1,0 +1,26 @@
+[
+  {
+    "EventId": 1,
+    "TimeCreated": "2026-12-03T10:00:00.000Z",
+    "Image": "C:\\\\Windows\\\\System32\\\\notepad.exe",
+    "ParentImage": "C:\\\\Windows\\\\explorer.exe",
+    "CommandLine": "notepad.exe",
+    "User": "SYNTHETIC\\\\Analyst"
+  },
+  {
+    "EventId": 1,
+    "TimeCreated": "2026-12-03T10:01:00.000Z",
+    "Image": "C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe",
+    "ParentImage": "C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe",
+    "CommandLine": "powershell.exe -NoProfile",
+    "User": "SYNTHETIC\\\\Analyst"
+  },
+  {
+    "EventId": 1,
+    "TimeCreated": "2026-12-03T10:02:00.000Z",
+    "Image": "C:\\\\Windows\\\\System32\\\\cmd.exe",
+    "ParentImage": "C:\\\\Program Files (x86)\\\\Microsoft\\\\Edge\\\\Application\\\\msedge.exe",
+    "CommandLine": "cmd.exe /c echo test",
+    "User": "SYNTHETIC\\\\Analyst"
+  }
+]

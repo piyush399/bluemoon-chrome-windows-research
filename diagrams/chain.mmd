@@ -1,0 +1,17 @@
+flowchart TD
+    A["Untrusted web content"] --> B["Chrome renderer / V8"]
+    B --> C["CVE-2026-85046<br/>V8 type confusion<br/>Publicly reported"]
+    C --> D["CVE-2026-87491<br/>V8 out-of-bounds write<br/>Reported sandbox-escape role"]
+    D --> E["Windows user-mode context"]
+    E --> F["CVE-2026-85880<br/>Windows ALPC local privilege escalation"]
+    F --> G["Potential higher-privilege impact"]
+
+    H["Candidate device inventory"] -. "separate observation; not exploit evidence" .-> I["Windows 11 build 26300<br/>Chrome 158.0.8127.37"]
+    J["No live exploit or chain reproduction"] -. "scope limitation" .-> K["No claim of compromise"]
+
+    classDef reported fill:#e8f1ff,stroke:#3465a4,color:#102a43;
+    classDef observed fill:#e9f7ef,stroke:#287a4b,color:#123b25;
+    classDef limitation fill:#fff4e5,stroke:#b36b00,color:#553300;
+    class C,D,F reported;
+    class I observed;
+    class J,K limitation;
