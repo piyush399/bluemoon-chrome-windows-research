@@ -1,0 +1,4 @@
+"Parent","Child","Result"
+"chrome.exe","powershell.exe","Suspicious"
+"chrome.exe","chrome.exe","Normal"
+"explorer.exe","notepad.exe","Normal"
