@@ -23,7 +23,7 @@ The project distinguishes between publicly reported research, candidate-performe
 bluemoon-chrome-windows-research/
 │
 ├── docs/
-│   ├── TASK-1-├── task-1-research.md
+│   ├── TASK-1- task-1-research.md
 │   ├── TASK-3-SECURITY-BOUNDARY-ANALYSIS.md
 │   └── TASK-4-DETECTION-AND-MITIGATION.md
 │
@@ -39,8 +39,6 @@ bluemoon-chrome-windows-research/
 │
 └── README.md
 ```
-
-*Note: The structure above represents the intended organization. File locations should be verified against the committed repository.*
 
 ## Task 1 — Vulnerability Research
 
