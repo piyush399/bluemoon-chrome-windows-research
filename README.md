@@ -23,7 +23,7 @@ The project distinguishes between publicly reported research, candidate-performe
 bluemoon-chrome-windows-research/
 │
 ├── docs/
-│   ├── TASK-1-VULNERABILITY-RESEARCH.md
+│   ├── TASK-1-├── task-1-research.md
 │   ├── TASK-3-SECURITY-BOUNDARY-ANALYSIS.md
 │   └── TASK-4-DETECTION-AND-MITIGATION.md
 │
@@ -159,4 +159,4 @@ The project emphasizes evidence-based conclusions and clearly distinguishes docu
 
 **Piyush Tayal**
 
-Cybersecurity Research | Vulnerability Assessment | Defensive Security
+
